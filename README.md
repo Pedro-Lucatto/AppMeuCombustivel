@@ -45,17 +45,3 @@ AppMeuCombustivel/
 - .NET MAUI
 - C# / XAML
 
-## Como executar
-
-```bash
-dotnet build
-dotnet run --project AppMeuCombustivel
-Requer o .NET SDK 10 com a workload MAUI instalada:
-dotnet workload install maui
-Plataformas alvo
-- Android (API 21+)
-- iOS 15.0+
-- Mac Catalyst 15.0+
-- Windows 10 (build 17763+)
-
----
